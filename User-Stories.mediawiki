@@ -1,0 +1,18 @@
+{|
+! Req. ID !! Description  !! Priority !! Estimated Work
+|-
+| US1 || As a service seeker I want to perform a search based on location. || ? || ?
+|-
+| US2 || As a service seeker I want to perform a search based on experience. || ? || ?
+|-
+| US3 || As a service seeker I want to perform a search based on entity. || ? || ?
+|-
+| US4 || As a user I want to be able to click a button to view recent postings from other users. || ? || ?
+|-
+| US5|| As a client, I want to be able to rate the service given by the service provider. || ? || ?
+|-
+| US6|| As a user I would like to be able to view the ratings for another user. || ? || ?
+|-
+| US7|| As a user I would like to be able to click a link to access the FAQ page. || ? || ?
+|-
+|}
