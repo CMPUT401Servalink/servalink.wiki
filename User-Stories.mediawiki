@@ -11,8 +11,31 @@
 |-
 | US5|| As a client, I want to be able to rate the service given by the service provider. || ? || ?
 |-
-| US6|| As a user I would like to be able to view the ratings for another user. || ? || ?
+| US6|| As a user I would like to be able to view the ratings and reviews for service providers. || ? || ?
 |-
 | US7|| As a user I would like to be able to click a link to access the FAQ page. || ? || ?
 |-
+| US8|| As a user I want to create an account/profile which includes my name, contact information, and photo or company logo. || ? || ?
+|-
+| US9|| As a service provider I want to choose from a selection of skills and tasks that I am able to offer. || ? || ?
+|-
+| US10|| As a service provider I want to indicate my experience level (professional/amateur). || ? || ?
+|-
+| US11|| As a service provider I want to browse available requests for services|| ? || ?
+|-
+| US12|| As a service seeker I want to choose the type of service that I need from a selection of available services. || ? || ?
+|-
+| US13|| As a service seeker I want to view the bids placed by providers for the services I request. || ? || ?
+|-
+| US14|| As a service seeker I want to choose my preferred service provider from the bidding providers. || ? || ?
+|-
+| US15|| As a service seeker I want to communicate with my chosen provider via email. || ? || ?
+|-
+| US16|| As a service seeker I want to . || ? || ?
+|-
+| US17|| As a service provider I want to include a description of the services that I provide. || ? || ?
+|-
+| US18|| As an administrator I want to add or remove user accounts. || ? || ?
+|-
+| US19|| As an administrator I want to add or remove service descriptions and tags. || ? || ?
 |}
