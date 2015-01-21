@@ -1,11 +1,11 @@
 {|
 ! Req. ID !! Description  !! Priority !! Estimated Work
 |-
-| US1 || As a service seeker I want to perform a search based on location. || ? || ?
+| US1 || As a service seeker I want to perform a search on service providers based on location. || ? || ?
 |-
-| US2 || As a service seeker I want to perform a search based on experience. || ? || ?
+| US2 || As a service seeker I want to perform a search on service providers based on experience. || ? || ?
 |-
-| US3 || As a service seeker I want to perform a search based on entity. || ? || ?
+| US3 || As a service seeker I want to perform a search on service providers based on entity. || ? || ?
 |-
 | US4 || As a user I want to be able to click a button to view recent postings from other users. || ? || ?
 |-
