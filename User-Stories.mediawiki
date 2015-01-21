@@ -21,7 +21,7 @@
 |-
 | US10|| As a service provider I want to indicate my experience level (professional/amateur). || ? || ?
 |-
-| US11|| As a service provider I want to browse available requests for services|| ? || ?
+| US11|| As a service provider I want to browse available requests for services. || ? || ?
 |-
 | US12|| As a service seeker I want to choose the type of service that I need from a selection of available services. || ? || ?
 |-
@@ -31,11 +31,15 @@
 |-
 | US15|| As a service seeker I want to communicate with my chosen provider via email. || ? || ?
 |-
-| US16|| As a service seeker I want to . || ? || ?
+| US16|| As a service provider I want to include a description of the services that I provide. || ? || ?
 |-
-| US17|| As a service provider I want to include a description of the services that I provide. || ? || ?
+| US17|| As an administrator I want to add or remove user accounts. || ? || ?
 |-
-| US18|| As an administrator I want to add or remove user accounts. || ? || ?
+| US18|| As an administrator I want to add or remove service descriptions and tags. || ? || ?
 |-
-| US19|| As an administrator I want to add or remove service descriptions and tags. || ? || ?
+| US19|| As a user I want to be able to log in to an existing account. || ? || ?
+|-
+| US20|| As a service provider, I want to be able to bid on service requests. || ? || ?
+|-
+| US21|| As a service seeker, I would like to be able to post a service request.  || ? || ?
 |}
