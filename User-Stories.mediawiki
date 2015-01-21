@@ -42,4 +42,8 @@
 | US20|| As a service provider, I want to be able to bid on service requests. || ? || ?
 |-
 | US21|| As a service seeker, I would like to be able to post a service request.  || ? || ?
+|-
+| US22|| As an admin, I would like to be able to review a post before it goes live.  || ? || ?
+|-
+| US23|| As a service seeker, I would like to be able to post a service request with a new tag.  || ? || ?
 |}
