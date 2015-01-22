@@ -54,6 +54,8 @@
 |US26|| As a user I want to be able to switch between being a service seeker and service provider. || ? || ?
 |-
 |US27|| As a service provider I want to be able to rate the customers (service seekers) whom I perform services for || ? || ?
+|-
+|US28|| As a user I want to be able to log out of my account. || ? || ?
 |}
 
 
