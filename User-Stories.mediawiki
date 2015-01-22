@@ -52,6 +52,8 @@
 |US25|| As a administrator I want to follow up (get feedback) with service seekers and providers after a service has been completed. || ? || ?
 |-
 |US26|| As a user I want to be able to switch between being a service seeker and service provider. || ? || ?
+|-
+|US27|| As a service provider I want to be able to rate the customers (service seekers) whom I perform services for || ? || ?
 |}
 
 
