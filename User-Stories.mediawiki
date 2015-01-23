@@ -1,61 +1,61 @@
 {|
-! Req. ID !! Description  !! Priority !! Estimated Work
+! Req. ID !! Description  !! Priority !! Initial Estimated Work
 |-
-| US1 || As a service seeker I want to perform a search on service providers based on location. || ? || ?
+| US1 || As a service seeker I want to perform a search on service providers based on location. || ? || 2
 |-
-| US2 || As a service seeker I want to perform a search on service providers based on experience. || ? || ?
+| US2 || As a service seeker I want to perform a search on service providers based on experience. || ? || 1
 |-
-| US3 || As a service seeker I want to perform a search on service providers based on entity. || ? || ?
+| US3 || As a service seeker I want to perform a search on service providers based on entity. || ? || 1
 |-
-| US4 || As a user I want to be able to click a button to view recent postings from other users. || ? || ?
+| US4 || As a user I want to be able to click a button to view recent postings from other users. || ? || 1
 |-
-| US5|| As a client, I want to be able to rate the service given by the service provider. || ? || ?
+| US5|| As a client, I want to be able to rate the service given by the service provider. || ? || 2
 |-
-| US6|| As a user I would like to be able to view the ratings and reviews for service providers. || ? || ?
+| US6|| As a user I would like to be able to view the ratings and reviews for service providers. || ? || 1
 |-
-| US7|| As a user I would like to be able to click a link to access the FAQ page. || ? || ?
+| US7|| As a user I would like to be able to click a link to access the FAQ page. || ? || 1
 |-
-| US8|| As a user I want to create an account/profile which includes my name, contact information, and photo or company logo. || ? || ?
+| US8|| As a user I want to create an account/profile which includes my name, contact information, and photo or company logo. || ? || 3
 |-
-| US9|| As a service provider I want to choose from a selection of skills and tasks that I am able to offer. || ? || ?
+| US9|| As a service provider I want to choose from a selection of skills and tasks that I am able to offer. || ? || 4
 |-
-| US10|| As a service provider I want to indicate my experience level (professional/amateur). || ? || ?
+| US10|| As a service provider I want to indicate my experience level (professional/amateur). || ? || 1
 |-
-| US11|| As a service provider I want to browse available requests for services. || ? || ?
+| US11|| As a service provider I want to browse available requests for services. || ? || 4
 |-
-| US12|| As a service seeker I want to choose the type of service that I need from a selection of available services. || ? || ?
+| US12|| As a service seeker I want to choose the type of service that I need from a selection of available services. || ? || 3
 |-
-| US13|| As a service seeker I want to view the bids placed by providers for the services I request. || ? || ?
+| US13|| As a service seeker I want to view the bids placed by providers for the services I request. || ? || 2
 |-
-| US14|| As a service seeker I want to choose my preferred service provider from the bidding providers. || ? || ?
+| US14|| As a service seeker I want to choose my preferred service provider from the bidding providers. || ? || 1
 |-
-| US15|| As a service seeker I want to communicate with my chosen provider via email. || ? || ?
+| US15|| As a service seeker I want to communicate with my chosen provider via messaging. || ? || 2
 |-
-| US16|| As a service provider I want to include a description of the services that I provide. || ? || ?
+| US16|| As a service provider I want to include a description of the services that I provide. || ? || 1
 |-
-| US17|| As an administrator I want to add or remove user accounts. || ? || ?
+| US17|| As an administrator I want to add or remove user accounts. || ? || 4
 |-
-| US18|| As an administrator I want to add or remove service descriptions and tags. || ? || ?
+| US18|| As an administrator I want to add or remove service descriptions and tags. || ? || 3
 |-
-| US19|| As a user I want to be able to log in to an existing account. || ? || ?
+| US19|| As a user I want to be able to log in to an existing account. || ? || 1
 |-
-| US20|| As a service provider, I want to be able to bid on service requests. || ? || ?
+| US20|| As a service provider, I want to be able to bid on service requests. || ? || 4
 |-
-| US21|| As a service seeker, I would like to be able to post a service request.  || ? || ?
+| US21|| As a service seeker, I would like to be able to post a service request.  || ? || 2
 |-
-| US22|| As an administrator, I would like to be able to review a post before it goes live.  || ? || ?
+| US22|| As an administrator, I would like to be able to review a post before it goes live.  || ? || 5
 |-
-| US23|| As a service seeker, I would like to be able to post a service request with a new tag.  || ? || ?
+| US23|| As a service seeker, I would like to be able to post a service request with a new tag.  || ? || 4
 |-
-| US24|| As a service seeker, I want to sort bids of a posting by ratings, price or availability. || ? || ?
+| US24|| As a service seeker, I want to sort bids of a posting by ratings, price or availability. || ? || 3
 |-
-|US25|| As an administrator I want to follow up (get feedback) with service seekers and providers after a service has been completed. || ? || ?
+|US25|| As an administrator I want to follow up (get feedback) with service seekers and providers after a service has been completed. || ? || 3
 |-
-|US26|| As a user I want to be able to switch between being a service seeker and service provider. || ? || ?
+|US26|| As a user I want to be able to switch between being a service seeker and service provider. || ? || 5
 |-
-|US27|| As a service provider I want to be able to rate the customers (service seekers) whom I perform services for || ? || ?
+|US27|| As a service provider I want to be able to rate the customers (service seekers) whom I perform services for || ? || 1
 |-
-|US28|| As a user I want to be able to log out of my account. || ? || ?
+|US28|| As a user I want to be able to log out of my account. || ? || 1
 |}
 
 
