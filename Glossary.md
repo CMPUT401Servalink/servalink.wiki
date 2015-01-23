@@ -7,5 +7,6 @@
 **Regular joe:** A user that does not possess special education/training/skill in performing a service. <br><br>
 **Rating:** A measurement (numerical) of how good a service provider is at performing a service. <br><br>
 **Review:** An assessment/report of how good a service provider is at performing a service. <br><br>
-
+**Notification:** An email sent by the server to inform Service seekers of new bids by service providers, or to inform service providers of new service requests related to their expertise. <br><br>
+**Request:** A submission made by a service seeker or provider, for a service not currently supported. Must be approved or rejected by a server administrator.
 
