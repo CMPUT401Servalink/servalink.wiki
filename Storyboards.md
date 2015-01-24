@@ -89,7 +89,7 @@ System Administrator:
 * US5 - Rating a service provider
 * US27 - Rating a service seeker
 
-### _System Administrator/Database Options_
+### _System Administrator / Database Options_
 **Associated User Stories:**
 * US17 - Add/Remove user accounts
 * US18 - Add/Remove descriptions/tags
