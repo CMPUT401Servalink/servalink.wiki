@@ -55,6 +55,7 @@ Service provider:
 * US14 - Selecting a provider
 * US15 - Communicating with a provider
 * US24 - Sorting bids
+* US26 - Switch between service seeker/provider
 
 ## Service Provider
 ### _Place bid screen_
@@ -75,10 +76,14 @@ Service provider:
 **Associated User Stories:**
 * US11 - Browse available service requests
 * US20 - Bidding on service requests
+* US26 - Switch between service seeker/provider
 
-### _Misc User Stories_
-* US - 
-* US - 
-* US - 
-* US - 
-* US - 
+### _Rating via site private messages_
+* US5 - Rating a service provider
+* US27 - Rating a service seeker
+
+### _System Administrator/Database Options_
+* US17 - Add/Remove user accounts
+* US18 - Add/Remove descriptions/tags
+* US22 - Review certain posts before going live
+* US25 - Follow up on seekers/providers
