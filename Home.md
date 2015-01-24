@@ -9,3 +9,6 @@ Servalink is envisioned as a platform that seeks to provide a mechanism for whic
 * [Storyboards](https://github.com/CMPUT401Servalink/servalink/wiki/Storyboards)
 * [Project Glossary](https://github.com/CMPUT401Servalink/servalink/wiki/Glossary)
 * [Resources/Competition](https://github.com/CMPUT401Servalink/servalink/wiki/Resources)
+
+## Miscellaneous
+* [Meeting Minutes](https://github.com/CMPUT401Servalink/servalink/wiki/Meeting-Minutes)
