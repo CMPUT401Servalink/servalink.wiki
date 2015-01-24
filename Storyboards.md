@@ -13,6 +13,12 @@ Service provider:
 * [Sign up screen](#provider-specific-sign-up-screen)
 * [Dashboard screen](#dashboard-screen-1)
 
+Rating System:
+* [Rating system](#rating-dash)
+
+System Administrator:
+* [Administrator functions](#admin-dash)
+
 ## All Users
 ### _Home page screen_
 ![home page screen](https://dl.dropbox.com/s/cvrswc3nazyn89t/Home.png)<br><br>
@@ -79,10 +85,12 @@ Service provider:
 * US26 - Switch between service seeker/provider
 
 ### _Rating via site private messages_
+![rating dash]**Associated User Stories:**
 * US5 - Rating a service provider
 * US27 - Rating a service seeker
 
 ### _System Administrator/Database Options_
+![admin dash]**Associated User Stories:**
 * US17 - Add/Remove user accounts
 * US18 - Add/Remove descriptions/tags
 * US22 - Review certain posts before going live
