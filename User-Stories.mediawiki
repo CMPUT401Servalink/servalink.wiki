@@ -1,4 +1,4 @@
-'''Note:''' ''Estimates are represented by a rating from 1 to 5. Where the number indicates approximately 1 day of development effort.''
+'''Note:''' ''Estimates are represented by a rating from 1 to 5. Where the number indicates approximately the required days of development effort.''
 
 {|
 ! Req. ID !! Description  !! Priority !! Initial Estimated Work
