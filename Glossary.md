@@ -1,4 +1,5 @@
 **Terminology:**<br><br>
+**Account:** A user's profile which is used to browse and access features of the system. <br><br>
 **Service:** Work (a job) to be performed by someone. <br><br>
 **Service seeker:** A user that is looking for a service to be completed for themselves.<br><br>
 **Service provider:** A user that performs services for service seekers. <br><br>
@@ -8,5 +9,5 @@
 **Rating:** A measurement (numerical) of how good a service provider is at performing a service. <br><br>
 **Review:** An assessment/report of how good a service provider is at performing a service. <br><br>
 **Notification:** An email sent by the server to inform Service seekers of new bids by service providers, or to inform service providers of new service requests related to their expertise. <br><br>
-**Request:** A submission made by a service seeker or provider, for a service not currently supported. Must be approved or rejected by a server administrator.
+**Request:** A submission made by a service seeker or provider, for a service not currently supported. Must be approved or rejected by a server administrator. <br><br>
 
