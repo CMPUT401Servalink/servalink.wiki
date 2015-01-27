@@ -1,2 +1,22 @@
-Friday, January 23 - Developer Meeting
+'''Friday, January 23 - Developer Meeting'''
 
+* Discussed preparation for requirements document submission
+** Subdivision of functionality into primary functions: Service provider, seeker, admin, system
+* Discussed time estimations, using story points vs time, overall story point estimation per sprint
+* Determined story points for each user story: 1 point = 1 day work/person
+* Kiana (TA) joined meeting, discussed:
+** Providing a repo, submitting pdf deadline, project manager, estimates of tasks
+** Suggest progress estimation for next sprint, burndown charts
+** Discussed Sprint 0, getting feedback from client and peers, followed by repairs
+* Arranged work contribution for requirements document:
+** User stories: all members
+** Story map: Michael, David
+** Story boards/related user stories: Jon
+** Release planning: Chance
+** Glossary: Paul
+** Resources: Michael, David
+** Requirements documentation: all members
+* Dr. Wong joined meeting, made inquiries about:
+** Time required per story point
+** Recommended: determining the number of points required per sprint
+** Recommended: determine which stories will be implemented in each sprint, also to be discussed with client to set scope
