@@ -1,4 +1,5 @@
 '''Friday, January 23 - Developer Meeting'''
+
 ''All group members present''
 
 * Discussed preparation for requirements document submission
