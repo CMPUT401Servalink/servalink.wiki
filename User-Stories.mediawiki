@@ -58,6 +58,8 @@
 |US27|| As a service provider I want to be able to rate the customers (service seekers) whom I perform services for || ? || 1
 |-
 |US28|| As a user I want to be able to log out of my account. || ? || 1
+|-
+|US29|| As an admin I want to be able to limit pictures on account to 10 || ? || ?
 |}
 
 
