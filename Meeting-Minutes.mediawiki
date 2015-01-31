@@ -45,15 +45,16 @@ Client discussion:
 **Didn't find any issues that require change presently 
 *Discussed Sprint 1
 **Primarily user account set up 
-*Kiana arrived:
-** Checked on Sprint and requirements for Jan 30 submission
-** Recommended fulfilling checklist points
-**Discussed requirements for Sprint 0
-**Documents can be on the repo if complete, no extra pdf required
 *Client asked about meeting requirements in a timely manner
 **What would be dropped if necessary?
 *Creation of fake user database required
 *Discussed domain, providers
 **Would like SQL DB backend
 *Arranged next client meeting Feb 11 at 8:00 a.m.
+Kiana (TA) discussion:
+* Checked on Sprint and requirements for Jan 30 submission
+* Recommended fulfilling checklist points
+*Discussed requirements for Sprint 0
+*Documents can be on the repo if complete, no extra pdf required
+
  
