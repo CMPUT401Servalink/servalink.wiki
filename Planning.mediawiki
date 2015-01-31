@@ -1,4 +1,8 @@
-Story Map link: https://www.featuremap.co/maps/mswillia/ServaLink
+Story Map link (for full sized image, right click on image and open in new tab):
+https://github.com/CMPUT401Servalink/servalink/blob/master/Sprint0Documents/servalinkreleaseplan.png
+
+User access to Story Map:
+https://www.featuremap.co/maps/mswillia/ServaLink
 
 {| class="prettytable"
 |-
