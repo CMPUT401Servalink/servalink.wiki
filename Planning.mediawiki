@@ -1,3 +1,5 @@
+Story Map link: https://www.featuremap.co/maps/mswillia/ServaLink
+
 {| class="prettytable"
 |-
 |
@@ -169,4 +171,22 @@ Subject to change.<br>
 |David
 |}
 
-Story Map link: https://www.featuremap.co/maps/mswillia/ServaLink
+'''Iteration plan for sprint 1:'''
+
+- US stands for user story
+
+- The points in effort estimates indicates the approximate amount of required days of development effort.
+
+''User story descriptions:''
+
+User story 8: As a user I want to create an account/profile which includes my name, contact information, and photo or company logo.
+
+User story 10: As a service provider I want to indicate my experience level (professional/amateur).
+
+User story 17: As an administrator I want to add or remove user accounts.
+
+User story 19: As a user I want to be able to log in to an existing account.
+
+User story 21: As a service seeker, I would like to be able to post a service request.
+
+User story 28: As a user I want to be able to log out of my account.
