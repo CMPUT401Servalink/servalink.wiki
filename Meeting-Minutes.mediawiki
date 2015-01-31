@@ -1,6 +1,6 @@
-Friday, January 16 - Client Meeting
+'''Friday, January 16 - Client Meeting'''
 
-*All group members present
+''All group members present''
 
 *Talked about the project more in detail and discussed hardware related items. We asked about getting more information on platform and how they wanted the website to start user stories. We than talked about a good meeting time to rejoin. This we found out will be 21st of January, 2015 at 8:00 AM MST. At this time we will start the work on the project. 
 Conclusion: In Closing we met the client in a formal setting. Discussed the project and set a meeting time for next Wednesday.  
