@@ -59,7 +59,7 @@
 |-
 |US28|| As a user I want to be able to log out of my account. || ? || 1
 |-
-|US29|| As an admin I want to be able to limit pictures on account to 10 || ? || ?
+|US29|| As an admin I want to be able to limit pictures on account to 10 || ? || 1
 |}
 
 
