@@ -22,3 +22,38 @@
 ** Time required per story point
 ** Recommended: determining the number of points required per sprint
 ** Recommended: determine which stories will be implemented in each sprint, also to be discussed with client to set scope
+
+
+'''Friday, January 30 - Client Meeting'''
+
+''All group members present''
+
+Client discussion:
+*Next iteration
+*How are we dividing up work 
+*Inquired whether website will be functional or will have design elements as well
+** Team indicated it will be both
+*Another spark developer has similar product, wants to work with clients on this project
+**Client demoed page
+**wants to charge percentage of the job - different model than ServaLink
+**concerns regarding model, retaining intellectual property
+**discussed that client would like to stick to path, not compromise on design 
+*Logos and graphic design
+**Client will work on providing a logo
+**Discussed acquiring a designer for graphics 
+*Clients have done quick read through requirements document
+**Didn't find any issues that require change presently 
+*Discussed Sprint 1
+**Primarily user account set up 
+*Kiana arrived:
+** Checked on Sprint and requirements for Jan 30 submission
+** Recommended fulfilling checklist points
+**Discussed requirements for Sprint 0
+**Documents can be on the repo if complete, no extra pdf required
+*Client asked about meeting requirements in a timely manner
+**What would be dropped if necessary?
+*Creation of fake user database required
+*Discussed domain, providers
+**Would like SQL DB backend
+*Arranged next client meeting Feb 11 at 8:00 a.m.
+ 
