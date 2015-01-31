@@ -82,4 +82,91 @@ Apr 10
 |}
 
 Subject to change.<br>
+
+{| class="prettytable"
+|-
+|
+'''Iteration plan'''
+|
+|
+'''Planned/Estimated'''
+|
+|
+'''Actual'''
+|
+|
+|
+|
+|-
+|Milestone
+|Activity
+|Start
+|End
+|Effort
+|Start
+|End
+|Effort
+|Assigned
+|-
+|Iteration 1
+|US 8
+|Jan 31
+|Feb 13
+|3
+|N/A
+|N/A
+|N/A
+|Paul
+|-
+|
+|US 10
+|Jan 31
+|Feb 13
+|1
+|N/A
+|N/A
+|N/A
+|Michael
+|-
+|
+|US 17
+|Jan 31
+|Feb 13
+|4
+|N/A
+|N/A
+|N/A
+|Chance
+|-
+|
+|US 19
+|Jan 31
+|Feb 13
+|1
+|N/A
+|N/A
+|N/A
+|David
+|-
+|
+|US 21
+|Jan 31
+|Feb 13
+|2
+|N/A
+|N/A
+|N/A
+|Jonathan
+|-
+|
+|US 28
+|Jan 31
+|Feb 13
+|1
+|N/A
+|N/A
+|N/A
+|David
+|}
+
 Story Map link: https://www.featuremap.co/maps/mswillia/ServaLink
