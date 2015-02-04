@@ -1,6 +1,6 @@
 **Terminology:**<br><br>
 **Account:** A user's profile which is used to browse and access features of the system. <br><br>
-**Entity:**  A term used to indicate whether the service provider is an individual or if the service provider is part of an organization 
+**Entity:**  A term used to indicate whether the service provider is an individual or if the service provider is part of an organization<br><br>
 **Bidding**: A monetary value/cost to complete a service for a service seeker provided by a service provider<br><br>
 **Notification:** An email sent by the server to inform Service seekers of new bids by service providers, or to inform service providers of new service requests related to their expertise. <br><br>
 **Professional:** A user/company that has special education/training/skill in performing a service. <br><br>
