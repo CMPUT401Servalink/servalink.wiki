@@ -63,6 +63,8 @@
 |US30|| As a service seeker, I want to be able to view the ratings for service providers.. || ? || 1
 |-
 |US31|| As an admin I want to be able to limit pictures on account to 10 || ? || 1
+|-
+|US32|| As a user I want to be able to create an account || ? || ?
 |}
 
 
