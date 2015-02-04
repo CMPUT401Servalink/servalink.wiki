@@ -93,5 +93,5 @@ System Administrator:
 **Associated User Stories:**
 * US17 - Add/Remove user accounts
 * US18 - Add/Remove descriptions/tags
-* US22 - Review certain posts before going live
+* US22 - Review all posts before going live
 * US25 - Follow up on seekers/providers
