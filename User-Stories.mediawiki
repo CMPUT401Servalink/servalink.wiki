@@ -43,11 +43,11 @@
 |-
 | US20|| As a service provider, I want to be able to bid on service requests. || ? || 4
 |-
-| US21|| As a service seeker, I would like to be able to post a service request.  || ? || 2
+| US21|| As a service seeker, I want to be able to post a service request.  || ? || 2
 |-
-| US22|| As an administrator, I would like to be able to review a post before it goes live.  || ? || 5
+| US22|| As an administrator, I want to be able to review a post before it goes live.  || ? || 5
 |-
-| US23|| As a service seeker, I would like to be able to post a service request with a new tag.  || ? || 4
+| US23|| As a service seeker, I want to be able to post a service request with a new tag.  || ? || 4
 |-
 | US24|| As a service seeker, I want to sort bids of a posting by ratings, price or availability. || ? || 3
 |-
