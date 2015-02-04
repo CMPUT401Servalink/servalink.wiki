@@ -28,7 +28,7 @@
 |-
 | US13|| As a service seeker I want to view the bids placed by providers for the services I request. || ? || 2
 |-
-| US14|| As a service seeker I want to choose my preferred service provider from the bidding providers. || ? || 1
+| US14|| As a service seeker I want to choose my service provider from the bidding providers. || ? || 1
 |-
 | US15|| As a service seeker I want to communicate with my chosen provider via messaging. || ? || 2
 |-
