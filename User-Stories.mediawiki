@@ -15,7 +15,7 @@
 |-
 | US6|| As a user I want to be able to view the ratings and reviews for service providers. || ? || 1
 |-
-| US7|| As a user I want to be able to click a link to access the FAQ page. || ? || 1
+| US7|| As a user I want to be able to access the FAQ page. || ? || 1
 |-
 | US8|| As a user I want to create an account/profile which includes my name, contact information, and photo or company logo. || ? || 3
 |-
