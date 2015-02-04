@@ -1,11 +1,10 @@
-'''Note:''' ''Estimates are done on a rating scale of 1 to 5. Where the number indicates an approximate amount  of required days of development effort.''
-
+'''Note:''' ''Estimates are done on a story point scale of 1 to 5, where 1 point = 1 day of ~5 hours of development effort by a single team member. 
 {|
 ! Req. ID !! Description  !! Priority !! Initial Estimated Work
 |-
 | US1 || As a service seeker I want to perform a search on service providers based on location. || ? || 2
 |-
-| US2 || As a service seeker I want to perform a search on service providers based on experience. || ? || 1
+| US2 || As a service seeker I want to perform a search on service providers based on experience level (professional/amateur). || ? || 1
 |-
 | US3 || As a service seeker I want to perform a search on service providers based on entity. || ? || 1
 |-
