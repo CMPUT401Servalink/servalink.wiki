@@ -16,7 +16,7 @@
 |-
 | US7|| As a user I want to be able to access the FAQ page. || ? || 1
 |-
-| US8|| As a user I want to create an account/profile which includes my name, contact information, and photo or company logo. || ? || 3
+| US8|| As a user I want to create a profile which includes my name, contact information, and photo or company logo. || ? || 3
 |-
 | US9|| As a service provider I want to choose from a selection of skills and tasks that I am able to offer. || ? || 4
 |-
