@@ -11,4 +11,5 @@
 **Service seeker:** A user that is looking for a service to be completed for themselves.<br><br>
 **Service provider:** A user that performs services for service seekers. <br><br>
 **Request:** A submission made by a service seeker or provider, for a service not currently supported. Must be approved or rejected by a server administrator. <br><br>
+**Service Description:** A field where the Service Provider can describe the service in detail that would allow seekers to understand the scope of work they can do. <br><br>
 
