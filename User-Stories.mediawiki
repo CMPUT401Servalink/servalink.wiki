@@ -48,7 +48,7 @@
 |-
 | US23|| As a service seeker, I want to be able to post a service request with a new tag.  || ? || 4
 |-
-| US24|| As a service seeker, I want to sort bids of a posting by ratings, price or availability. || ? || 3
+| US24|| As a service seeker, I want to sort bids of a service request by ratings, price or availability. || ? || 3
 |-
 |US25|| As an administrator I want to follow up (get feedback) with service seekers and providers after a service has been completed. || ? || 3
 |-
