@@ -18,7 +18,7 @@
 |-
 | US8|| As a user I want to create a profile which includes my name, contact information, and photo or company logo. || ? || 3
 |-
-| US9|| As a service provider I want to choose from a selection of skills and tasks that I am able to offer. || ? || 4
+| US9|| As a service provider I want to choose one or more services that I am able to provide from a list of options that will be viewable on my profile || ? || 4
 |-
 | US10|| As a service provider I want to indicate my experience level (professional/amateur). || ? || 1
 |-
