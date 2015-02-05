@@ -2,76 +2,76 @@
 {|
 ! Req. ID !! Description  !! Priority !! Initial Estimated Work
 |-
-| US1 || As a service seeker I want to perform a search on service providers based on location. || ? || 2
+| US1 || As a service seeker I want to perform a search on service providers based on location. || Medium || 2
 |-
-| US2 || As a service seeker I want to perform a search on service providers based on experience level (professional/amateur) and associated rating. || ? || 1
+| US2 || As a service seeker I want to perform a search on service providers based on experience level (professional/amateur) and associated rating. || Low || 1
 |-
-| US3 || As a service seeker I want to perform a search on service providers based on entity. || ? || 1
+| US3 || As a service seeker I want to perform a search on service providers based on entity. || Low || 1
 |-
-| US4 || As a user I want to be able to view the three most recent postings from any users. || ? || 1
+| US4 || As a user I want to be able to view the three most recent postings from any users. || Medium || 1
 |-
-| US5|| As a service seeker, I want to be able to rate the service given by the service provider on a scale of 0 to 5. || ? || 2
+| US5|| As a service seeker, I want to be able to rate the service given by the service provider on a scale of 0 to 5. || Low || 2
 |-
-| US6|| As a service seeker, I want to be able to view the reviews for service providers. || ? || 1
+| US6|| As a service seeker, I want to be able to view the reviews for service providers. || Low || 1
 |-
-| US7|| As a user I want to be able to access the FAQ page. || ? || 1
+| US7|| As a user I want to be able to access the FAQ page. || Low || 1
 |-
-| US8|| As a user I want to create a profile which includes my name, contact information, and photo or company logo. || ? || 3
+| US8|| As a user I want to create a profile which includes my name, contact information, and photo or company logo. || Medium || 3
 |-
-| US9|| As a service provider I want to choose one or more services that I am able to provide from a list of options that will be viewable on my profile || ? || 4
+| US9|| As a service provider I want to choose one or more services that I am able to provide from a list of options that will be viewable on my profile || High || 4
 |-
-| US10|| As a service provider I want to indicate my experience level (professional/amateur). || ? || 1
+| US10|| As a service provider I want to indicate my experience level (professional/amateur). || Medium || 1
 |-
-| US11|| As a service provider I want to browse available requests for services. || ? || 4
+| US11|| As a service provider I want to browse available requests for services. || High || 4
 |-
-| US12|| As a service seeker I want to choose the type of service that I need from a selection of available services. || ? || 3
+| US12|| As a service seeker I want to choose the type of service that I need from a selection of available services. || High || 3
 |-
-| US13|| As a service seeker I want to view the bids placed by providers for the services I request. || ? || 2
+| US13|| As a service seeker I want to view the bids placed by providers for the services I request. || Medium || 2
 |-
-| US14|| As a service seeker I want to choose my service provider from the bidding providers. || ? || 1
+| US14|| As a service seeker I want to choose my service provider from the bidding providers. || Medium || 1
 |-
-| US15|| As a service seeker I want to communicate with my chosen provider via messaging. || ? || 2
+| US15|| As a service seeker I want to communicate with my chosen provider via messaging. || Medium || 2
 |-
-| US16|| As a service provider I want to include a description of the services that I provide. || ? || 1
+| US16|| As a service provider I want to include a description of the services that I provide. || Medium || 1
 |-
-| US17|| As an administrator I want to edit, add, or remove user accounts. || ? || 4
+| US17|| As an administrator I want to edit, add, or remove user accounts. || High || 4
 |-
-| US18|| As an administrator I want to edit, add, or remove service descriptions and tags from posted services. || ? || 3
+| US18|| As an administrator I want to edit, add, or remove service descriptions and tags from posted services. || Medium || 3
 |-
-| US19|| As a user I want to be able to log in to an existing account of mine. || ? || 1
+| US19|| As a user I want to be able to log in to an existing account of mine. || High || 1
 |-
-| US20|| As a service provider, I want to be able to bid on service requests. || ? || 4
+| US20|| As a service provider, I want to be able to bid on service requests. || High || 4
 |-
-| US21|| As a service seeker, I want to be able to post a service request with an existing tag.  || ? || 2
+| US21|| As a service seeker, I want to be able to post a service request with an existing tag.  || High || 2
 |-
-| US22|| As an administrator, I want to be able to review a service request with unsupported tags or services before it goes live, and approve or reject it going live.  || ? || 5
+| US22|| As an administrator, I want to be able to review a service request with unsupported tags or services before it goes live, and approve or reject it going live.  || Medium || 5
 |-
-| US23|| As a service seeker, I want to be able to post a service request with a new (non pre-existing) tag  || ? || 4
+| US23|| As a service seeker, I want to be able to post a service request with a new (non pre-existing) tag  || High || 4
 |-
-| US24|| As a service seeker, I want to sort bids of a posting by ratings, price or location. || ? || 3
+| US24|| As a service seeker, I want to sort bids of a posting by ratings, price or location. || Medium || 3
 |-
-|US25|| As an administrator I want to get ratings and reviews from service seekers and providers after the completion of a service.  || ? || 3
+|US25|| As an administrator I want to get ratings and reviews from service seekers and providers after the completion of a service.  || Low || 3
 |-
-|US26|| As a user I want to be able to switch between being a service seeker and service provider. || ? || 5
+|US26|| As a user I want to be able to switch between being a service seeker and service provider. || High || 5
 |-
-|US27|| As a service provider I want to be able to rate the customers (service seekers) whom I perform services for || ? || 1
+|US27|| As a service provider I want to be able to rate the customers (service seekers) whom I perform services for || Low || 1
 |-
-|US28|| As a user I want to be able to log out of my account. || ? || 1
+|US28|| As a user I want to be able to log out of my account. || High || 1
 |-
-|US29|| As a service seeker, I want to be able to view the reviews for service providers. || ? || 1
+|US29|| As a service seeker, I want to be able to view the reviews for service providers. || Medium || 1
 |-
-|US30|| As a service seeker, I want to be able to view the ratings for service providers.. || ? || 1
+|US30|| As a service seeker, I want to be able to view the ratings for service providers. || Medium || 1
 |-
-|US31|| As an admin I want to be able to limit pictures on account to 10 || ? || 1
+|US31|| As an admin I want to be able to limit pictures on account to 10 || Low || 1
 |-
-|US32|| As a user I want to be able to create an account || ? || 1
+|US32|| As a user I want to be able to create an account || High || 1
 |-
-|US33|| As a service provider I want to add new tasks and skills descriptions to the existing list || ? || 1
+|US33|| As a service provider I want to add new tasks and skills descriptions to the existing list || Medium || 1
 |-
-|US34|| As the system, I want to send email notifications to inform service seekers of new bids placed on their service request. || ? || 2
+|US34|| As the system, I want to send email notifications to inform service seekers of new bids placed on their service request. || Medium || 2
 |-
-|US35|| As the system, I want to send email notifications to inform servicer providers of new service requests related to their skills. || ? || 2
+|US35|| As the system, I want to send email notifications to inform servicer providers of new service requests related to their skills. || Low || 2
 |-
-|US36|| As a user I want to be able to update the details of my profile || ? || 1
+|US36|| As a user I want to be able to update the details of my profile || Medium || 1
 |-
 |}
