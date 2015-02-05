@@ -6,7 +6,7 @@
 |-
 | US2 || As a service seeker I want to perform a search on service providers based on experience level (professional/amateur). || ? || 1
 |-
-| US3 || As a service seeker I want to perform a search on service providers based on entity. || ? || 1
+| US3 || As a service seeker I want to perform a search on service providers based on entity and/or associated rating. || ? || 1
 |-
 | US4 || As a user I want to be able to view the three most recent postings from any users. || ? || 1
 |-
