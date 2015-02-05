@@ -1,3 +1,5 @@
+==Overview==
+
 Story Map link (for full sized image, right click on image and open in new tab):
 https://github.com/CMPUT401Servalink/servalink/blob/master/Sprint0Documents/servalinkreleaseplan.png
 
@@ -175,7 +177,20 @@ Subject to change.<br>
 |David
 |}
 
-'''Iteration plan for sprint 1:'''
+
+==Initial Plan==
+
+Sprint 1: In sprint one we tackle any item that is required to use the system such as user profile creation(stating the experience level of a service provider), being able to add accounts and the ability to remove accounts if the user violates the Terms of Service. As well, we will be working on getting posting service requests to work in this sprint. 
+
+Sprint 2: This is the sprint that we get the service providers the option to allow in the profile, the services they provide as well as a way for communication between providers and seekers. We also give the admin the ability to remove posts and allow seekers to search for service providers based on location.
+
+Sprint 3: Sprint three is getting providers the ability to choose jobs based on what they offer. As well as rate the customers who they do service for. We will also add the ability for seekers to rate the providers, request a service with a new tag, an FAQ section, and the ability for seekers to search for providers based on experience.
+
+Sprint 4:  In this sprint we give the seekers the ability to search for providers based on the entity and providers the ability to browse requests for services. We will also be implementing a toggle for providers and seekers to be interchangeable so that providers can also be seekers without creating a new account. For admins, we will get the email reminder system set up to remind users to submit feedback for the service they gave/received.
+
+Sprint 5 : Sprint five is setting up the bidding system so providers can give customer ratings. As well we will add the ability for seekers to view placed bids and sort providers by posting/ratings/price. We will also be looking into providing a way for users to view recent postings from other users. For admins we give them the ability to remove or add tags that may have come up.
+
+==Iteration Plan For Sprint 1==
 
 - US stands for user story
 
