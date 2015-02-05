@@ -65,6 +65,8 @@
 |US31|| As an admin I want to be able to limit pictures on account to 10 || ? || 1
 |-
 |US32|| As a user I want to be able to create an account || ? || ?
+|-
+|US33|| As a user I want to be able to update the details of my profile || ? || ?
 |}
 
 
