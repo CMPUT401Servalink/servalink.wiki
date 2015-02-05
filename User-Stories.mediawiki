@@ -4,7 +4,7 @@
 |-
 | US1 || As a service seeker I want to perform a search on service providers based on location. || ? || 2
 |-
-| US2 || As a service seeker I want to perform a search on service providers based on experience level (professional/amateur) and/or associated rating. || ? || 1
+| US2 || As a service seeker I want to perform a search on service providers based on experience level (professional/amateur) and associated rating. || ? || 1
 |-
 | US3 || As a service seeker I want to perform a search on service providers based on entity. || ? || 1
 |-
