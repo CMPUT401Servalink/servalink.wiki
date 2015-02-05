@@ -50,7 +50,7 @@
 |-
 | US24|| As a service seeker, I want to sort bids of a posting by ratings, price or location. || ? || 3
 |-
-|US25|| As an administrator I want to follow up (get feedback) with service seekers and providers after a service has been completed. || ? || 3
+|US25|| As an administrator I want to get ratings and reviews from service seekers and providers after the completion of a service.  || ? || 3
 |-
 |US26|| As a user I want to be able to switch between being a service seeker and service provider. || ? || 5
 |-
