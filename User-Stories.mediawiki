@@ -8,7 +8,7 @@
 |-
 | US3 || As a service seeker I want to perform a search on service providers based on entity. || ? || 1
 |-
-| US4 || As a user I want to be able to view recent postings from other users. || ? || 1
+| US4 || As a user I want to be able to view the three most recent postings from any users. || ? || 1
 |-
 | US5|| As a service seeker, I want to be able to rate the service given by the service provider on a scale of 0 to 5. || ? || 2
 |-
