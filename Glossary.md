@@ -12,4 +12,8 @@
 **Service provider:** A user that performs services for service seekers. <br><br>
 **Request:** A submission made by a service seeker or provider, for a service not currently supported. Must be approved or rejected by a server administrator. <br><br>
 **Service Description:** A field where the Service Provider can describe the service in detail that would allow seekers to understand the scope of work they can do. <br><br>
+**User:** A person with an account who can be either a service seeker, service provider or both.
+**Post:** A listing made by a service seeker for a service that they are looking for. <br><br>
+**Experience:** Categorization of a service provider as a qualified trained professional or as an untrained amateur. <br><br>
+**Tag:** A short description/indicator of which categories a service belongs in. Allows for organization and searching for services based upon the tag description. <br><br>
 
