@@ -36,7 +36,7 @@
 |-
 | US17|| As an administrator I want to edit, add, or remove user accounts. || ? || 4
 |-
-| US18|| As an administrator I want to edit, add, or remove service descriptions and tags. || ? || 3
+| US18|| As an administrator I want to edit, add, or remove service descriptions and tags from posted services. || ? || 3
 |-
 | US19|| As a user I want to be able to log in to an existing account. || ? || 1
 |-
