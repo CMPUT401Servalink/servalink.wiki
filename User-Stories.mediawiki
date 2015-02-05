@@ -64,9 +64,14 @@
 |-
 |US31|| As an admin I want to be able to limit pictures on account to 10 || ? || 1
 |-
-|US32|| As a user I want to be able to create an account || ? || ?
+|US32|| As a user I want to be able to create an account || ? || 1
 |-
-|US33|| As a user I want to be able to update the details of my profile || ? || ?
+|US33|| As a service provider I want to add new tasks and skills descriptions to the existing list || ? || 1
+|-
+|US34|| As the system, I want to send email notifications to inform service seekers of new bids placed on their service request. || ? || 2
+|-
+|US35|| As the system, I want to send email notifications to inform servicer providers of new service requests related to their skills. || ? || 2
+|-
+|US36|| As a user I want to be able to update the details of my profile || ? || 1
+|-
 |}
-
-
