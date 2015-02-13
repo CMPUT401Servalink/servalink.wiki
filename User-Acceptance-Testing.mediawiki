@@ -1,0 +1,50 @@
+{| class="wikitable"
+|-
+|-
+!scope="row" colspan="2" | User Story 19
+|-
+! scope="row"| Description
+|As a user I want to be able to log in to an existing account of mine.
+|-
+! scope="row" | Setup
+| # Create an account with username "John" and password "Smith" through registration from the website
+# Create an account with username "Bob" and "Jones" as an administrator
+|-
+! scope="row" | Instructions
+| # Log in to website using "John" as username and password "SMITH"
+# Log in to website using "John1" as username and password "123"
+# Log in to website using "Bob" as username and password "Jones"
+# Log in to website using "John" as username and password "Smith"
+|-
+! scope="row" | Expected Results
+| 
+* Failed log in attempts: 
+** username: "John" password: "SMITH"
+** username: "John1" password: "123"
+* Log in success:
+** username: "Bob" password "Jones"
+** username: "John" password "Smith"
+|-
+|}
+
+{| class="wikitable"
+|-
+|-
+!scope="row" colspan="2" | User Story 28
+|-
+! scope="row"| Description
+|As a user I want to be able to log out of my account.
+|-
+! scope="row" | Setup
+| # Create an account with username "John" and password "Smith" if account does not already exist
+# Log in to website using "John" as username and "Smith" as password
+|-
+! scope="row" | Instructions
+| # When logged in successfully, click log out
+# Check if user is still logged in after clicking logout
+|-
+! scope="row" | Expected Results
+| 
+Successfully logged out.
+|-
+|}
